@@ -5,7 +5,6 @@
 
 **Author:** Daksh Goyal
 
----
 
 ## 🚀 Overview
 
@@ -18,7 +17,6 @@ The model is optimized for:
 ✔ Web apps (Streamlit)
 ✔ Integration with farm-tech solutions
 
----
 
 ## 🧠 Model Summary
 
@@ -32,7 +30,6 @@ The model is optimized for:
 * **Input Size:** **224 × 224**
 * **Format:** PyTorch `.pth`
 
----
 
 ## 🌐 Live Demo
 
@@ -48,7 +45,6 @@ Upload a leaf image → get:
 ✔ Severity level
 ✔ Recommended action
 
----
 
 ## 🤗 HuggingFace Model
 
@@ -63,7 +59,6 @@ Available assets:
 * `class_names.json`
 * `README.md` (this file)
 
----
 
 ## 🏗 Model Architecture (Training Setup)
 
@@ -88,7 +83,6 @@ model.classifier[1] = nn.Sequential(
 * Adam optimizer
 * Early stopping possible
 
----
 
 ## 📊 Supported Classes
 
@@ -111,7 +105,6 @@ Includes diseases & healthy leaves of:
 
 (Full list of 38 classes included in `class_names.json`)
 
----
 
 ## 🖼 Inference Example
 
@@ -142,7 +135,6 @@ print("Predicted Class:", CLASS_NAMES[index])
 print("Confidence:", float(probs[index]))
 ```
 
----
 
 ## 🔌 API / Integration Use Cases
 
@@ -154,7 +146,6 @@ This model can be integrated into:
 📸 Drone-based crop scanning pipelines
 🌍 IoT/edge deployment for field devices
 
----
 
 ## 🖥 Deployment
 
@@ -165,7 +156,6 @@ This model can be integrated into:
 | **HuggingFace**     | ✔ Model Hosted | [https://huggingface.co/Daksh159/plant-disease-mobilenetv2](https://huggingface.co/Daksh159/plant-disease-mobilenetv2) |
 | **Streamlit Cloud** | ✔ Web App Live | [https://agriguard271005.streamlit.app/](https://agriguard271005.streamlit.app/)                                       |
 
----
 
 ## 🏁 Future Improvements
 
@@ -177,7 +167,6 @@ Planned enhancements:
 * Region-based crop disease localization
 * Larger dataset fine-tuning
 
----
 
 ## 🙌 Acknowledgements
 
