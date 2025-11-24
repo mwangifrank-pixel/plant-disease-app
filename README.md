@@ -1,3 +1,19 @@
+---
+license: apache-2.0
+language:
+- en
+metrics:
+- accuracy
+pipeline_tag: image-classification
+tags:
+- plant-disease
+- mobilenetv2
+- image-classification
+- computer-vision
+- deep-learning
+- agriculture
+- cnn
+---
 
 # 🌿 Plant Disease Classification – MobileNetV2
 
@@ -175,4 +191,3 @@ Planned enhancements:
 * Kaggle
 * Streamlit Cloud
 * HuggingFace 🤗
-
